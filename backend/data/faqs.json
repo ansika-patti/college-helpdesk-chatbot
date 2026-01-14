@@ -1,0 +1,282 @@
+[
+  {
+    "keywords": ["document submission", "documents required", "admission documents", "verification list"],
+    "answer": "For admission/document verification, students usually need: 10th marksheet, 12th marksheet, Transfer Certificate (TC), Migration Certificate, Category certificate (if applicable), Passport photo, ID proof (Aadhar), JEE allotment/admission proof, and fee payment receipt. Always confirm the latest list from the official institute notice/website."
+  },
+  {
+    "keywords": ["physical reporting", "reporting date", "institute reporting", "admission reporting"],
+    "answer": "Physical reporting means you must visit the institute in person on the announced date for document verification, hostel allotment, and final admission steps. Check the institute website or admission portal for the exact reporting schedule."
+  },
+  {
+    "keywords": ["hostel allotment", "hostel process", "room allotment", "hostel registration"],
+    "answer": "Hostel allotment usually happens during physical reporting or orientation. You may need to fill a hostel form, submit required documents, and pay hostel/mess fees. Room allotment is typically done by the hostel office or warden."
+  },
+  {
+    "keywords": ["fees payment", "fee receipt", "how to pay fees", "online fee payment"],
+    "answer": "Fees are generally paid through the institute’s online portal/net banking. After payment, download and save the fee receipt because it may be required during document verification and future reference."
+  },
+  {
+    "keywords": ["late fee payment", "fee deadline missed", "payment deadline", "penalty"],
+    "answer": "If you miss the fee deadline, the system may block registration or add a late fine. Immediately contact the Academic Office or Accounts section and request guidance. Don’t wait, because deadlines are usually strict."
+  },
+  {
+    "keywords": ["orientation", "induction program", "freshers orientation", "welcome program"],
+    "answer": "Orientation/induction is a program for new students to understand academics, campus life, rules, clubs, and registration. It usually happens before classes start. The exact schedule is announced on the institute website."
+  },
+  {
+    "keywords": ["classes start", "commencement of classes", "semester begins", "academic calendar"],
+    "answer": "The start of classes is mentioned in the academic calendar. Check the institute website under Academics → Academic Calendar. If it’s not updated yet, keep checking the portal frequently."
+  },
+  {
+    "keywords": ["document verification", "verification process", "admission verification", "original documents"],
+    "answer": "Document verification is the process where the institute checks your original certificates and keeps copies if required. Carry originals + photocopies and keep them in a folder. Verification is mandatory to confirm admission."
+  },
+  {
+    "keywords": ["admission cancelled", "missing documents", "verification failed", "problem in admission"],
+    "answer": "If any document is missing or incorrect, your admission can be kept pending or cancelled. Inform the admission office immediately and submit the pending document as soon as possible with proof/undertaking if allowed."
+  },
+  {
+    "keywords": ["medical certificate", "fitness certificate", "medical checkup", "health form"],
+    "answer": "Some institutes require a medical fitness certificate during admission/hostel entry. Download the official format (if provided), get it signed by a registered doctor, and submit it during reporting."
+  },
+  {
+    "keywords": ["mess fees", "mess charges", "monthly mess", "mess payment"],
+    "answer": "Mess fees are usually paid semester-wise or monthly depending on the institute rules. You’ll be informed during hostel registration. Keep the payment receipt for future use."
+  },
+  {
+    "keywords": ["hostel rules", "in-time", "hostel timing", "night entry"],
+    "answer": "Hostels have in-time rules for safety. Late entry may require permission from the warden. Always follow hostel rules to avoid disciplinary issues."
+  },
+  {
+    "keywords": ["hostel leave", "going home", "permission", "outing form"],
+    "answer": "To go home or outside campus, students generally need to fill a leave/outing form and get approval from the hostel warden or authority. Rules vary by hostel and institute."
+  },
+  {
+    "keywords": ["room change", "changing hostel room", "room swap", "hostel room issue"],
+    "answer": "Room change is possible only after official approval. You must submit a request to the warden/hostel office with a valid reason. Room swaps without permission are usually not allowed."
+  },
+  {
+    "keywords": ["course registration", "register subjects", "semester registration", "add drop"],
+    "answer": "Course registration is done at the beginning of each semester via the academic portal. You choose subjects as per your curriculum. Add/Drop window is usually open for a limited time after registration."
+  },
+  {
+    "keywords": ["academic portal", "login not working", "forgot password", "student login issue"],
+    "answer": "If your portal login isn’t working, try resetting the password or check if your account is activated. If the problem continues, contact the institute IT support or Academic Office."
+  },
+  {
+    "keywords": ["timetable", "class schedule", "lecture timing", "schedule pdf"],
+    "answer": "The timetable is typically shared by the department or uploaded on the academic portal/notice board. You can also ask your class mentor or faculty coordinator."
+  },
+  {
+    "keywords": ["attendance", "minimum attendance", "75 percent rule", "attendance shortage"],
+    "answer": "Most colleges require a minimum attendance (often around 75%) to appear in exams. If your attendance is low, contact the course instructor and attend extra classes regularly to improve."
+  },
+  {
+    "keywords": ["exam form", "semester exam registration", "exam application", "hall ticket"],
+    "answer": "Exam registration or exam form filling is required before end-sem exams. Fill it through the academic portal within the deadline, and download the hall ticket/admit card if issued."
+  },
+  {
+    "keywords": ["backlog", "supplementary exam", "reappear", "arrear"],
+    "answer": "If you fail a subject, it becomes a backlog/arrear. You may need to register for a supplementary exam or repeat the course as per institute rules. Check your academic regulations for details."
+  },
+  {
+    "keywords": ["scholarship", "mcm scholarship", "fee waiver", "financial assistance"],
+    "answer": "Scholarships like MCM/fee waivers depend on eligibility criteria such as income, merit, or category. Check the scholarship notice on the institute website and submit required documents before the deadline."
+  },
+  {
+    "keywords": ["income certificate", "needed for scholarship", "family income proof"],
+    "answer": "Income certificate is required for scholarships/fee waivers. It must be issued by the competent authority (like Tehsildar/Revenue officer) and should be valid as per the academic year requirement."
+  },
+  {
+    "keywords": ["bonafide certificate", "student certificate", "bonafide apply"],
+    "answer": "Bonafide certificate is issued by the institute confirming you are a student. You can apply through the academic office/online portal. It’s used for scholarships, passports, travel concessions, etc."
+  },
+  {
+    "keywords": ["fee refund", "refund policy", "cancel admission refund", "withdrawal"],
+    "answer": "Fee refund depends on refund rules and the date of withdrawal. Submit the withdrawal form and bank details to the academic/accounts office. Refund time and amount depend on official policy."
+  },
+  {
+    "keywords": ["library", "library card", "borrow books", "library timing"],
+    "answer": "To use the library, you may need a library card or institute ID. Library timings are displayed at the library entrance or on the institute website. Borrowing limits depend on institute rules."
+  },
+  {
+    "keywords": ["wifi", "internet not working", "campus wifi login", "network issue"],
+    "answer": "Campus Wi-Fi usually requires institute login credentials. If Wi-Fi isn’t working, restart your device, forget & reconnect network, and check if your account is active. If it still fails, contact the IT helpdesk."
+  },
+  {
+    "keywords": ["id card", "student id", "lost id card", "new id card"],
+    "answer": "If your ID card is lost, report it to the admin office immediately. You may need to submit an application and pay a reissue fee to get a new ID card."
+  },
+  {
+    "keywords": ["clubs", "student activities", "societies", "technical clubs"],
+    "answer": "Clubs and societies recruit students during orientation or through announcements. You can join technical, cultural, sports, or hobby clubs. Follow institute notices and seniors’ guidance."
+  },
+  {
+    "keywords": ["medical emergency", "health center", "hospital", "first aid"],
+    "answer": "For medical emergencies, contact the campus health center first. If serious, the security/administration may arrange hospital support. Save important campus emergency numbers in your phone."
+  },
+  {
+    "keywords": ["ragging", "anti ragging", "complaint", "ragging help"],
+    "answer": "Ragging is strictly prohibited. If you face any issue, report immediately to the Anti-Ragging Committee, faculty mentor, warden, or use the official helpline. Your safety is the priority."
+  },
+  {
+    "keywords": ["internship", "training", "summer internship", "internship process"],
+    "answer": "Internships are generally done during summer break or as part of training. You can apply via online platforms or through the placement cell. Some institutes require NOC from the department."
+  },
+  {
+    "keywords": ["placement cell", "tpo", "career guidance", "placement registration"],
+    "answer": "The placement cell manages internships and placements. Students must register on the placement portal and follow company eligibility criteria. Official placement notices are shared via email or portal."
+  },
+  {
+    "keywords": ["resume", "cv format", "resume making", "placement resume"],
+    "answer": "A good resume should include your education, skills, projects, internships, achievements, and relevant links (GitHub/LinkedIn). Keep it 1 page if you’re a fresher and focus on your best projects."
+  },
+  {
+    "keywords": ["change branch", "branch upgrade", "branch change process", "cgpa criteria"],
+    "answer": "Branch change is possible only if the institute allows it and depends on CGPA and seat availability. The process and deadline are announced by the academic office after the first year."
+  },
+  {
+    "keywords": ["migration", "transfer", "leaving college", "withdraw admission"],
+    "answer": "If you want to leave the institute, you must apply for withdrawal/migration through the academic office. You may need to clear dues and collect documents like TC and migration certificate."
+  },
+  {
+    "keywords": ["duplicate marksheet", "lost certificate", "document reissue", "reprint"],
+    "answer": "For reissue of documents, you must submit an application to the academic office with proof (FIR/loss letter if required) and pay the required charges. Processing time varies."
+  },
+  {
+    "keywords": ["outing permission", "outing process", "go outside campus", "outing rules"],
+    "answer": "For outing outside campus, students usually need to fill an outing form or take permission through the hostel warden system (online or register). Always carry your ID card and return before the hostel in-time to avoid issues."
+  },
+  {
+    "keywords": ["outing timing", "hostel outing hours", "day out", "evening outing"],
+    "answer": "Outing timing depends on hostel rules. Usually students are allowed to go out in free hours, but they must return before in-time. Some hostels may restrict late-night outings for safety."
+  },
+  {
+    "keywords": ["late entry", "missed hostel in-time", "hostel late return", "night entry"],
+    "answer": "If you return late, you may have to write a late-entry reason in the hostel register or inform the warden. Repeated late entries can lead to warnings or disciplinary action."
+  },
+  {
+    "keywords": ["overnight leave", "going home", "long leave", "holiday leave"],
+    "answer": "For overnight leave or going home, you usually need to submit a leave form, provide travel details, and get approval from the hostel warden/authority. Some hostels also require parent confirmation."
+  },
+  {
+    "keywords": ["parents permission", "leave approval", "hostel leave parents call", "guardian permission"],
+    "answer": "In some cases (especially first years), the hostel office may require parents/guardian confirmation for leaving campus overnight. It’s done for safety and record purposes."
+  },
+  {
+    "keywords": ["other food options", "food besides mess", "canteen", "cafeteria"],
+    "answer": "Apart from the mess, you can usually eat at the campus canteen/cafeteria, small food stalls (if available), or nearby shops outside the campus. Many students also use food delivery apps if allowed by campus rules."
+  },
+  {
+    "keywords": ["night canteen", "late night food", "midnight snacks", "canteen open time"],
+    "answer": "Some campuses have a night canteen or late-night snacks option. Timings depend on institute rules. If there is no night canteen, students usually keep snacks or arrange food before the canteen closes."
+  },
+  {
+    "keywords": ["food delivery", "zomato swiggy", "online food order", "delivery inside campus"],
+    "answer": "Food delivery availability depends on campus security rules. Some institutes allow delivery only at the main gate. If delivery is allowed, students usually collect it from a fixed location like the gate or security office."
+  },
+  {
+    "keywords": ["mess food problem", "bad mess food", "mess complaint", "food quality issue"],
+    "answer": "If mess food quality is poor, you can complain to the mess committee, hostel representatives, or warden. Many institutes have a feedback register or online complaint system for food-related issues."
+  },
+  {
+    "keywords": ["veg nonveg mess", "non veg options", "mess menu", "special food days"],
+    "answer": "Mess menu is fixed weekly and shared on notice boards or hostel groups. Non-veg availability depends on hostel/mess policy. Sometimes special items are included on weekends or festivals."
+  },
+  {
+    "keywords": ["region biased", "regional discrimination", "north south bias", "language issue"],
+    "answer": "If you feel people are being region biased, don’t take stress—most students become friendly with time. Try mixing with diverse groups through clubs, sports, labs, and events. If discrimination becomes serious, report it to your mentor, warden, or student counseling cell."
+  },
+  {
+    "keywords": ["language problem", "can't speak hindi", "communication issue", "english speaking"],
+    "answer": "If you’re not comfortable in one language, you can communicate in English. Most students understand English in technical institutes. Also, friends usually help each other learn basic phrases over time."
+  },
+  {
+    "keywords": ["friend circle", "making friends", "feeling lonely", "social life"],
+    "answer": "It’s common to feel lonely initially. Joining clubs, attending events, sitting with new people in class, and participating in group activities helps build a friend circle quickly. Give it some time."
+  },
+  {
+    "keywords": ["toxic seniors", "senior behavior", "bad seniors", "how to deal with seniors"],
+    "answer": "Most seniors are helpful, but if anyone behaves wrongly, avoid engaging and stay calm. If it becomes harassment or bullying, report it to hostel authorities or the anti-ragging committee immediately."
+  },
+  {
+    "keywords": ["campus map", "college route", "navigate campus", "locations"],
+    "answer": "For campus navigation, check the institute website or ask seniors for a campus map. You can also mark key places like academic block, admin office, hostel, mess, library, and auditorium on your phone for easier navigation."
+  },
+  {
+    "keywords": ["academic block location", "department building", "classrooms", "lecture halls"],
+    "answer": "The academic block/department buildings are usually near the main academic area. Your timetable may mention room numbers or block names. If confused, ask the security desk or any senior nearby."
+  },
+  {
+    "keywords": ["library location", "where is library", "library route", "how to reach library"],
+    "answer": "The library is usually located inside or near the academic complex. You can ask at the reception/security or follow signboards on campus. New students can also take help from orientation guides."
+  },
+  {
+    "keywords": ["hostel route", "how to reach hostel", "hostel directions", "new hostel student"],
+    "answer": "Hostels are generally located in the residential zone of campus. During reporting, volunteers or guards guide freshers. If you’re new, ask any hostel staff or senior—they’ll guide you quickly."
+  },
+  {
+    "keywords": ["medical center location", "dispensary", "health center route", "where is clinic"],
+    "answer": "The campus medical center/dispensary is usually near the hostel zone or admin area. For emergencies, you can directly contact security or hostel warden to guide you immediately."
+  },
+  {
+    "keywords": ["professors list", "faculty teaching", "who teaches", "subject teacher"],
+    "answer": "The list of professors teaching a subject is usually shared through the timetable, course registration portal, or department notice. If you want to confirm, check the academic portal or ask your class coordinator."
+  },
+  {
+    "keywords": ["best professor", "good teacher", "faculty feedback", "which professor is better"],
+    "answer": "Faculty teaching style differs for everyone. The best way is to attend a few classes, ask seniors for honest feedback, and choose courses wisely if electives are available."
+  },
+  {
+    "keywords": ["professor strict", "grading strict", "marks strict", "attendance strict teacher"],
+    "answer": "Some professors are strict in grading and attendance. To stay safe, attend classes regularly, submit assignments on time, and clear doubts early. Maintaining discipline avoids future problems."
+  },
+  {
+    "keywords": ["how to talk to professor", "doubt clearing", "approach teacher", "email professor"],
+    "answer": "You can talk to professors after class, during office hours, or email them politely. Mention your name, roll number, course name, and clearly explain your doubt. Most professors appreciate genuine effort."
+  },
+  {
+    "keywords": ["professor mail format", "email format", "how to write email", "official email"],
+    "answer": "In an email to a professor, use a proper subject line, greet respectfully, introduce yourself (name + roll number), mention course name, explain your request briefly, and end with 'Thank you'. Keep it formal and short."
+  },
+  {
+    "keywords": ["attendance criteria", "minimum attendance", "attendance requirement", "attendance rule"],
+    "answer": "Most institutes require a minimum attendance (commonly around 75%) to be eligible for end-sem exams. Some professors may allow relaxation only in medical cases or official events. Always check your academic handbook or department rules."
+  },
+  {
+    "keywords": ["attendance shortage", "low attendance", "can't write exam", "debarred"],
+    "answer": "If attendance is below the required limit, you may be debarred from the exam. Contact your professor or academic advisor immediately and explain the reason. Medical certificate may help only if rules allow it."
+  },
+  {
+    "keywords": ["medical leave attendance", "attendance medical", "sick leave", "doctor certificate"],
+    "answer": "Medical leave may be considered only if you submit a valid medical certificate and follow the institute process. Submit documents early and inform your faculty/mentor to avoid last-minute problems."
+  },
+  {
+    "keywords": ["attendance for labs", "lab attendance rule", "practical attendance", "lab missing"],
+    "answer": "Lab attendance is usually stricter than theory because labs require hands-on work. Missing labs may lead to zero marks or rework. Always attend labs or take permission beforehand if you must miss."
+  },
+  {
+    "keywords": ["attendance for sports events", "participating in events", "official leave", "representation leave"],
+    "answer": "If you represent the institute in sports/events, you may get attendance relaxation if approved officially. You need permission letters from the concerned authority and submit proof to faculty."
+  },
+  {
+    "keywords": ["mentor", "faculty advisor", "who is mentor", "mentor help"],
+    "answer": "A mentor/faculty advisor is assigned to guide students in academics and personal issues. You can contact them for registration problems, attendance concerns, and general support."
+  },
+  {
+    "keywords": ["lost belongings", "lost item", "lost and found", "missing stuff"],
+    "answer": "If you lose something on campus, check with the security office, hostel office, or lost-and-found area. Inform your friends and class groups too—many items get returned quickly."
+  },
+  {
+    "keywords": ["complaint system", "grievance", "report issue", "student complaint"],
+    "answer": "For any grievance related to academics, hostel, or campus issues, you can report to the respective office (Academic/Hostel/Admin). Many institutes also have an online grievance portal or student support cell."
+  },
+  {
+    "keywords": ["campus security", "gate pass", "entry exit", "id checking"],
+    "answer": "Campus security usually checks ID cards at entry/exit points for safety. Always carry your student ID, especially during outings, late evenings, or when collecting deliveries at the gate."
+  },
+  {
+    "keywords": ["campus facilities", "gym", "sports ground", "indoor games"],
+    "answer": "Most colleges have facilities like gym, sports grounds, and indoor game areas. Access rules depend on timings and student ID. You can ask sports office or seniors about timings and membership."
+  }
+]
